@@ -1,7 +1,7 @@
 {
  "targetDate": "2026-12-02",
  "targetDateLabel": "12/2(水)",
- "updatedAt": "12/1 09:47 更新",
+ "updatedAt": "12/2 18:54 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -19,15 +19,49 @@
  "locked": false,
  "predictions": [
   {
+   "storeId": "para-mabashi",
+   "storeName": "パラッツォ馬橋駅前",
+   "area": "馬橋・車25分",
+   "score": 81.6,
+   "scoreLabel": "期待度 非常に高い",
+   "rank": "本命",
+   "kishu": [
+    "カバネリ",
+    "ジャグラー",
+    "化物語",
+    "海門"
+   ],
+   "checks": [
+    "2のつく日（ベイズ勝率 0.52・17回中10回）",
+    "公式Xで取材、来店、周年（抽選時刻）",
+    "晒し屋4件が言及（@surotore8192・@chiba_pachislo・@slo1_tyou）",
+    "第三者評価 strong"
+   ]
+  },
+  {
    "storeId": "para-misato",
    "storeName": "パラッツォ三郷中央",
    "area": "三郷・車10分",
-   "score": 46.3,
-   "scoreLabel": "様子見",
-   "rank": "本命",
+   "score": 71.3,
+   "scoreLabel": "期待度 高い",
+   "rank": "対抗",
    "kishu": [],
    "checks": [
-    "特定日/BIGBOSS（ベイズ勝率 0.47・15回中8回）"
+    "特定日/BIGBOSS（ベイズ勝率 0.47・15回中8回）",
+    "公式Xで周年（抽選時刻）"
+   ]
+  },
+  {
+   "storeId": "yasuda-misato",
+   "storeName": "やすだ三郷",
+   "area": "三郷・車10分",
+   "score": 47.9,
+   "scoreLabel": "様子見",
+   "rank": "穴",
+   "kishu": [],
+   "checks": [
+    "ブラック独占取材（ベイズ勝率 0.38・12回中5回）",
+    "公式Xで取材の告知あり"
    ]
   },
   {
@@ -36,22 +70,79 @@
    "area": "八潮・車15分",
    "score": 43.0,
    "scoreLabel": "様子見",
-   "rank": "対抗",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "周年12/27（ベイズ勝率 0.40・1回中1回）"
    ]
   },
   {
-   "storeId": "para-mabashi",
-   "storeName": "パラッツォ馬橋駅前",
-   "area": "馬橋・車25分",
-   "score": 41.6,
+   "storeId": "peark-soka",
+   "storeName": "ピーアーク草加",
+   "area": "草加・車20分",
+   "score": 43.0,
    "scoreLabel": "様子見",
-   "rank": "穴",
+   "rank": "その他",
+   "kishu": [
+    "カバネリ",
+    "SAO",
+    "リコリコ",
+    "ミリオンゴッド"
+   ],
+   "checks": [
+    "晒し屋@slot_channel_（信頼度B）で取材、来店、サキドリ（台数・抽選時刻）",
+    "晒し屋1件が言及（@slot_channel_）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "kicona-matsudo",
+   "storeName": "キコーナ松戸",
+   "area": "松戸・車25分",
+   "score": 43.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "沖ドキ",
+    "リオ"
+   ],
+   "checks": [
+    "晒し屋@chiba_pachislo（信頼度A）で取材、来店、調査の告知あり",
+    "晒し屋1件が言及（@chiba_pachislo）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 41.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
    "kishu": [],
    "checks": [
-    "2のつく日（ベイズ勝率 0.52・17回中10回）"
+    "公式Xで取材、来店、スロパチの告知あり",
+    "晒し屋2件が言及（@chiba_pachislo・@slotchousatai）",
+    "第三者評価 medium"
+   ]
+  },
+  {
+   "storeId": "maruhan-kameari",
+   "storeName": "マルハン亀有",
+   "area": "亀有・車30分",
+   "score": 36.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "リコリコ",
+    "ゴッド",
+    "炎炎",
+    "喰種"
+   ],
+   "checks": [
+    "晒し屋@slo1_tyousataiZ（信頼度B）で告知（台数）",
+    "晒し屋1件が言及（@slo1_tyousataiZ）",
+    "第三者評価 single"
    ]
   },
   {
@@ -60,22 +151,15 @@
    "area": "八潮・車15分",
    "score": 29.0,
    "scoreLabel": "見送り",
-   "rank": "穴",
-   "kishu": [],
+   "rank": "その他",
+   "kishu": [
+    "北斗",
+    "番長",
+    "押忍!番長",
+    "\nP北斗"
+   ],
    "checks": [
     "ガブっとセブン取材（ベイズ勝率 0.40・1回中1回）"
-   ]
-  },
-  {
-   "storeId": "yasuda-misato",
-   "storeName": "やすだ三郷",
-   "area": "三郷・車10分",
-   "score": 27.9,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "ブラック独占取材（ベイズ勝率 0.38・12回中5回）"
    ]
   },
   {
@@ -91,58 +175,10 @@
    ]
   },
   {
-   "storeId": "peark-soka",
-   "storeName": "ピーアーク草加",
-   "area": "草加・車20分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "kicona-matsudo",
-   "storeName": "キコーナ松戸",
-   "area": "松戸・車25分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
    "storeId": "rakuen",
    "storeName": "楽園南越谷",
    "area": "南越谷・車20分",
    "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "maruhan-kameari",
-   "storeName": "マルハン亀有",
-   "area": "亀有・車30分",
-   "score": 11.0,
    "scoreLabel": "見送り",
    "rank": "その他",
    "kishu": [],
