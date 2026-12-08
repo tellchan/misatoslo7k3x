@@ -1,7 +1,7 @@
 {
  "targetDate": "2026-12-08",
  "targetDateLabel": "12/8(火)",
- "updatedAt": "12/7 04:44 更新",
+ "updatedAt": "12/8 10:03 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -22,12 +22,31 @@
    "storeId": "para-misato",
    "storeName": "パラッツォ三郷中央",
    "area": "三郷・車10分",
-   "score": 51.6,
-   "scoreLabel": "期待度 やや高い",
+   "score": 79.6,
+   "scoreLabel": "期待度 高い",
    "rank": "本命",
+   "kishu": [
+    "乙女",
+    "モンハン"
+   ],
+   "checks": [
+    "シン特定日/BUZZ（ベイズ勝率 0.59・18回中12回）",
+    "公式Xで周年の告知あり",
+    "晒し屋1件が言及（@kata_sainokuni）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "para-mabashi",
+   "storeName": "パラッツォ馬橋駅前",
+   "area": "馬橋・車25分",
+   "score": 61.9,
+   "scoreLabel": "期待度 やや高い",
+   "rank": "対抗",
    "kishu": [],
    "checks": [
-    "シン特定日/BUZZ（ベイズ勝率 0.59・18回中12回）"
+    "8のつく日（ベイズ勝率 0.42・15回中7回）",
+    "公式Xで取材、来店、周年（抽選時刻）"
    ]
   },
   {
@@ -36,22 +55,95 @@
    "area": "八潮・車15分",
    "score": 51.6,
    "scoreLabel": "期待度 やや高い",
-   "rank": "対抗",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "スロパチ来店in埼玉（ベイズ勝率 0.59・18回中12回）"
    ]
   },
   {
-   "storeId": "para-mabashi",
-   "storeName": "パラッツォ馬橋駅前",
-   "area": "馬橋・車25分",
-   "score": 36.9,
+   "storeId": "peark-soka",
+   "storeName": "ピーアーク草加",
+   "area": "草加・車20分",
+   "score": 43.0,
    "scoreLabel": "様子見",
    "rank": "穴",
-   "kishu": [],
+   "kishu": [
+    "カバネリ",
+    "SAO",
+    "リコリコ",
+    "喰種"
+   ],
    "checks": [
-    "8のつく日（ベイズ勝率 0.42・15回中7回）"
+    "晒し屋@slo1_tyousataiZ（信頼度B）で取材、来店、サキドリ（台数）",
+    "晒し屋1件が言及（@slo1_tyousataiZ）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "rakuen",
+   "storeName": "楽園南越谷",
+   "area": "南越谷・車20分",
+   "score": 43.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "番長",
+    "女神のカフェテラス",
+    "\nL押忍番長番付",
+    "\nLアサルトリリィ"
+   ],
+   "checks": [
+    "公式Xで新台入替（台数・抽選時刻）"
+   ]
+  },
+  {
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 39.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "ジャグラー",
+    "山佐"
+   ],
+   "checks": [
+    "公式Xで来店の告知あり",
+    "晒し屋1件が言及（@chiba_pachislo）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "yasuda-yashio",
+   "storeName": "やすだ八潮",
+   "area": "八潮・車15分",
+   "score": 36.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "番長",
+    "\nP大海物語5スペシャルALTA2",
+    "\nP大海物語スペシャルプラスRCA",
+    "\nL押忍番長番付"
+   ],
+   "checks": [
+    "公式Xで来店（台数）"
+   ]
+  },
+  {
+   "storeId": "yasuda-misato",
+   "storeName": "やすだ三郷",
+   "area": "三郷・車10分",
+   "score": 36.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "番長",
+    "押忍!番長"
+   ],
+   "checks": [
+    "公式Xで取材（台数・抽選時刻）"
    ]
   },
   {
@@ -60,20 +152,10 @@
    "area": "草加・車20分",
    "score": 18.0,
    "scoreLabel": "見送り",
-   "rank": "穴",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "peark-soka",
-   "storeName": "ピーアーク草加",
-   "area": "草加・車20分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
    "rank": "その他",
-   "kishu": [],
+   "kishu": [
+    "ジャグラー"
+   ],
    "checks": [
     "該当法則なし・告知なし。店格のみでの評価"
    ]
@@ -83,54 +165,6 @@
    "storeName": "キコーナ松戸",
    "area": "松戸・車25分",
    "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "rakuen",
-   "storeName": "楽園南越谷",
-   "area": "南越谷・車20分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "yasuda-yashio",
-   "storeName": "やすだ八潮",
-   "area": "八潮・車15分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "yasuda-misato",
-   "storeName": "やすだ三郷",
-   "area": "三郷・車10分",
-   "score": 11.0,
    "scoreLabel": "見送り",
    "rank": "その他",
    "kishu": [],
