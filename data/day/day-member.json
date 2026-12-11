@@ -1,7 +1,7 @@
 {
- "targetDate": "2026-12-11",
- "targetDateLabel": "12/11(金)",
- "updatedAt": "12/10 11:04 更新",
+ "targetDate": "2026-12-12",
+ "targetDateLabel": "12/12(土)",
+ "updatedAt": "12/11 14:04 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -19,12 +19,98 @@
  "locked": false,
  "predictions": [
   {
+   "storeId": "para-misato",
+   "storeName": "パラッツォ三郷中央",
+   "area": "三郷・車10分",
+   "score": 56.5,
+   "scoreLabel": "期待度 やや高い",
+   "rank": "本命",
+   "kishu": [],
+   "checks": [
+    "鬼に金棒ポスター（ベイズ勝率 0.70・6回中6回）"
+   ],
+   "basis": [
+    {
+     "title": "法則: 鬼に金棒ポスター",
+     "body": "開催パターン「月ゾロ日中心」。日付で該当。6回適用して6回成功、ベイズ勝率 0.700（Tier2）。"
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [],
+   "scores": {
+    "v1": 56.5,
+    "v1_third_avg": null,
+    "v2": null,
+    "star_v1": 3
+   },
+   "breakdown": {
+    "rank": 25,
+    "rule": 31.5,
+    "kokuchi": 0,
+    "third": 0
+   }
+  },
+  {
+   "storeId": "rakuen",
+   "storeName": "楽園南越谷",
+   "area": "南越谷・車20分",
+   "score": 48.5,
+   "scoreLabel": "様子見",
+   "rank": "対抗",
+   "kishu": [],
+   "checks": [
+    "月日ゾロ目（ベイズ勝率 0.50・12回中7回）",
+    "晒し屋1件が言及（@slotchousatai）",
+    "第三者評価 single"
+   ],
+   "basis": [
+    {
+     "title": "法則: 月日ゾロ目",
+     "body": "開催パターン「ゾロ目日」。日付で該当。12回適用して7回成功、ベイズ勝率 0.500（Tier2）。"
+    },
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（1件）",
+     "body": "晒し屋 1件 が 取材・来店・スロパチ。",
+     "kishu": [],
+     "posts": [
+      {
+       "who": "晒し屋@slotchousatai(A) 12/11 12:00",
+       "text": "取材・来店・スロパチの情報「12/12(土),13(日) オススメ店舗」",
+       "url": "https://x.com/slotchousatai/status/2131222447550579178"
+      }
+     ]
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [
+    {
+     "label": "@slotchousatai 12/11 12:00",
+     "url": "https://x.com/slotchousatai/status/2131222447550579178"
+    }
+   ],
+   "scores": {
+    "v1": 48.5,
+    "v1_third_avg": 50.9,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 18,
+    "rule": 22.5,
+    "kokuchi": 0,
+    "third": 8
+   }
+  },
+  {
    "storeId": "garden-yashio",
    "storeName": "新!ガーデン八潮",
    "area": "八潮・車15分",
    "score": 43.0,
    "scoreLabel": "様子見",
-   "rank": "本命",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "周年12/27（ベイズ勝率 0.40・1回中1回）"
@@ -52,20 +138,53 @@
    }
   },
   {
+   "storeId": "para-mabashi",
+   "storeName": "パラッツォ馬橋駅前",
+   "area": "馬橋・車25分",
+   "score": 41.6,
+   "scoreLabel": "様子見",
+   "rank": "穴",
+   "kishu": [],
+   "checks": [
+    "2のつく日（ベイズ勝率 0.52・17回中10回）"
+   ],
+   "basis": [
+    {
+     "title": "法則: 2のつく日",
+     "body": "開催パターン「2日・12日・22日」。日付で該当。17回適用して10回成功、ベイズ勝率 0.524（Tier2）。"
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [],
+   "scores": {
+    "v1": 41.6,
+    "v1_third_avg": null,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 18,
+    "rule": 23.6,
+    "kokuchi": 0,
+    "third": 0
+   }
+  },
+  {
    "storeId": "kicona-matsudo",
    "storeName": "キコーナ松戸",
    "area": "松戸・車25分",
    "score": 40.5,
    "scoreLabel": "様子見",
-   "rank": "対抗",
+   "rank": "その他",
    "kishu": [],
    "checks": [
-    "東京喰種インパクト（ベイズ勝率 0.50・6回中4回）"
+    "KO取材（ベイズ勝率 0.50・6回中4回）"
    ],
    "basis": [
     {
-     "title": "法則: 東京喰種インパクト",
-     "body": "開催パターン「10日・20日頃」。日付で該当。6回適用して4回成功、ベイズ勝率 0.500（Tier2）。"
+     "title": "法則: KO取材",
+     "body": "開催パターン「13日・23日頃」。日付で該当。6回適用して4回成功、ベイズ勝率 0.500（Tier2）。"
     }
    ],
    "chusen": "",
@@ -85,34 +204,34 @@
    }
   },
   {
-   "storeId": "sap-soka",
-   "storeName": "SAP草加",
-   "area": "草加・車20分",
-   "score": 36.0,
+   "storeId": "yasuda-misato",
+   "storeName": "やすだ三郷",
+   "area": "三郷・車10分",
+   "score": 38.0,
    "scoreLabel": "様子見",
-   "rank": "穴",
+   "rank": "その他",
    "kishu": [],
    "checks": [
-    "四店傑集取材（ベイズ勝率 0.40・1回中1回）"
+    "双乱ノ刻（ベイズ勝率 0.60・6回中5回）"
    ],
    "basis": [
     {
-     "title": "法則: 四店傑集取材",
-     "body": "開催パターン「毎月11日」。日付で該当。1回適用して1回成功、ベイズ勝率 0.400（Tier3）。"
+     "title": "法則: 双乱ノ刻",
+     "body": "開催パターン「月日ゾロ目」。日付で該当。6回適用して5回成功、ベイズ勝率 0.600（Tier2）。"
     }
    ],
    "chusen": "",
    "narabi": "",
    "sources": [],
    "scores": {
-    "v1": 36.0,
+    "v1": 38.0,
     "v1_third_avg": null,
     "v2": null,
     "star_v1": 2
    },
    "breakdown": {
-    "rank": 18,
-    "rule": 18.0,
+    "rank": 11,
+    "rule": 27.0,
     "kokuchi": 0,
     "third": 0
    }
@@ -123,7 +242,7 @@
    "area": "八潮・車15分",
    "score": 29.0,
    "scoreLabel": "見送り",
-   "rank": "穴",
+   "rank": "その他",
    "kishu": [],
    "checks": [
     "ガブっとセブン取材（ベイズ勝率 0.40・1回中1回）"
@@ -151,10 +270,58 @@
    }
   },
   {
-   "storeId": "para-misato",
-   "storeName": "パラッツォ三郷中央",
-   "area": "三郷・車10分",
-   "score": 25.0,
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 19.0,
+   "scoreLabel": "見送り",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "晒し屋1件が言及（@slotchousatai）",
+    "第三者評価 single"
+   ],
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（1件）",
+     "body": "晒し屋 1件 が 取材・来店・スロパチ。",
+     "kishu": [],
+     "posts": [
+      {
+       "who": "晒し屋@slotchousatai(A) 12/11 12:00",
+       "text": "取材・来店・スロパチの情報「12/12(土),13(日) オススメ店舗」",
+       "url": "https://x.com/slotchousatai/status/2131222447550579178"
+      }
+     ]
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [
+    {
+     "label": "@slotchousatai 12/11 12:00",
+     "url": "https://x.com/slotchousatai/status/2131222447550579178"
+    }
+   ],
+   "scores": {
+    "v1": 19.0,
+    "v1_third_avg": 36.1,
+    "v2": null,
+    "star_v1": 1
+   },
+   "breakdown": {
+    "rank": 11,
+    "rule": 0.0,
+    "kokuchi": 0,
+    "third": 8
+   }
+  },
+  {
+   "storeId": "sap-soka",
+   "storeName": "SAP草加",
+   "area": "草加・車20分",
+   "score": 18.0,
    "scoreLabel": "見送り",
    "rank": "その他",
    "kishu": [],
@@ -166,13 +333,13 @@
    "narabi": "",
    "sources": [],
    "scores": {
-    "v1": 25.0,
+    "v1": 18.0,
     "v1_third_avg": null,
     "v2": null,
     "star_v1": 1
    },
    "breakdown": {
-    "rank": 25,
+    "rank": 18,
     "rule": 0.0,
     "kokuchi": 0,
     "third": 0
@@ -201,118 +368,6 @@
    },
    "breakdown": {
     "rank": 18,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "para-mabashi",
-   "storeName": "パラッツォ馬橋駅前",
-   "area": "馬橋・車25分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 18.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 18,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "rakuen",
-   "storeName": "楽園南越谷",
-   "area": "南越谷・車20分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 18.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 18,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 11.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 11,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "yasuda-misato",
-   "storeName": "やすだ三郷",
-   "area": "三郷・車10分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 11.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 11,
     "rule": 0.0,
     "kokuchi": 0,
     "third": 0
