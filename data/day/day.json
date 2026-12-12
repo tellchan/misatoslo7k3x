@@ -1,7 +1,7 @@
 {
- "targetDate": "2026-12-12",
- "targetDateLabel": "12/12(土)",
- "updatedAt": "12/11 14:04 更新",
+ "targetDate": "2026-12-13",
+ "targetDateLabel": "12/13(日)",
+ "updatedAt": "12/12 13:55 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -19,27 +19,18 @@
  "locked": false,
  "predictions": [
   {
-   "storeId": "para-misato",
-   "storeName": "パラッツォ三郷中央",
-   "area": "三郷・車10分",
-   "score": 56.5,
-   "scoreLabel": "期待度 やや高い",
-   "rank": "本命",
-   "kishu": [],
-   "checks": [
-    "鬼に金棒ポスター（ベイズ勝率 0.70・6回中6回）"
-   ]
-  },
-  {
-   "storeId": "rakuen",
-   "storeName": "楽園南越谷",
-   "area": "南越谷・車20分",
-   "score": 48.5,
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 44.0,
    "scoreLabel": "様子見",
-   "rank": "対抗",
-   "kishu": [],
+   "rank": "本命",
+   "kishu": [
+    "喰種",
+    "エヴァ"
+   ],
    "checks": [
-    "月日ゾロ目（ベイズ勝率 0.50・12回中7回）",
+    "公式Xで取材の告知あり",
     "晒し屋1件が言及（@slotchousatai）",
     "第三者評価 single"
    ]
@@ -50,22 +41,10 @@
    "area": "八潮・車15分",
    "score": 43.0,
    "scoreLabel": "様子見",
-   "rank": "穴",
+   "rank": "対抗",
    "kishu": [],
    "checks": [
     "周年12/27（ベイズ勝率 0.40・1回中1回）"
-   ]
-  },
-  {
-   "storeId": "para-mabashi",
-   "storeName": "パラッツォ馬橋駅前",
-   "area": "馬橋・車25分",
-   "score": 41.6,
-   "scoreLabel": "様子見",
-   "rank": "穴",
-   "kishu": [],
-   "checks": [
-    "2のつく日（ベイズ勝率 0.52・17回中10回）"
    ]
   },
   {
@@ -74,22 +53,34 @@
    "area": "松戸・車25分",
    "score": 40.5,
    "scoreLabel": "様子見",
-   "rank": "その他",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "KO取材（ベイズ勝率 0.50・6回中4回）"
    ]
   },
   {
-   "storeId": "yasuda-misato",
-   "storeName": "やすだ三郷",
+   "storeId": "para-misato",
+   "storeName": "パラッツォ三郷中央",
    "area": "三郷・車10分",
-   "score": 38.0,
-   "scoreLabel": "様子見",
+   "score": 34.0,
+   "scoreLabel": "見送り",
+   "rank": "穴",
+   "kishu": [],
+   "checks": [
+    "ナビ子AI予想【機種仕掛け】★5(毎週日曜日)（未実測・事前確率 0.20）"
+   ]
+  },
+  {
+   "storeId": "maruhan-kameari",
+   "storeName": "マルハン亀有",
+   "area": "亀有・車30分",
+   "score": 32.0,
+   "scoreLabel": "見送り",
    "rank": "その他",
    "kishu": [],
    "checks": [
-    "双乱ノ刻（ベイズ勝率 0.60・6回中5回）"
+    "日替わりテーマ（ベイズ勝率 0.47・11回中6回）"
    ]
   },
   {
@@ -105,10 +96,10 @@
    ]
   },
   {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 19.0,
+   "storeId": "rakuen",
+   "storeName": "楽園南越谷",
+   "area": "南越谷・車20分",
+   "score": 26.0,
    "scoreLabel": "見送り",
    "rank": "その他",
    "kishu": [],
@@ -142,9 +133,21 @@
    ]
   },
   {
-   "storeId": "maruhan-kameari",
-   "storeName": "マルハン亀有",
-   "area": "亀有・車30分",
+   "storeId": "para-mabashi",
+   "storeName": "パラッツォ馬橋駅前",
+   "area": "馬橋・車25分",
+   "score": 18.0,
+   "scoreLabel": "見送り",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "該当法則なし・告知なし。店格のみでの評価"
+   ]
+  },
+  {
+   "storeId": "yasuda-misato",
+   "storeName": "やすだ三郷",
+   "area": "三郷・車10分",
    "score": 11.0,
    "scoreLabel": "見送り",
    "rank": "その他",

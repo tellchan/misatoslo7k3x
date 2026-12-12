@@ -1,7 +1,7 @@
 {
  "targetDate": "2026-12-12",
  "targetDateLabel": "12/12(土)",
- "updatedAt": "12/11 14:04 更新",
+ "updatedAt": "12/12 13:55 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -22,25 +22,102 @@
    "storeId": "para-misato",
    "storeName": "パラッツォ三郷中央",
    "area": "三郷・車10分",
-   "score": 56.5,
-   "scoreLabel": "期待度 やや高い",
+   "score": 81.5,
+   "scoreLabel": "期待度 非常に高い",
    "rank": "本命",
    "kishu": [],
    "checks": [
-    "鬼に金棒ポスター（ベイズ勝率 0.70・6回中6回）"
+    "鬼に金棒ポスター（ベイズ勝率 0.70・6回中6回）",
+    "公式Xで収録、実践（抽選人数・抽選時刻）"
+   ]
+  },
+  {
+   "storeId": "para-mabashi",
+   "storeName": "パラッツォ馬橋駅前",
+   "area": "馬橋・車25分",
+   "score": 74.6,
+   "scoreLabel": "期待度 高い",
+   "rank": "対抗",
+   "kishu": [],
+   "checks": [
+    "2のつく日（ベイズ勝率 0.52・17回中10回）",
+    "公式Xで取材、来店、応援団（抽選時刻）",
+    "晒し屋2件が言及（@amakusayasuwo・@amakusayasuwo）",
+    "第三者評価 single"
    ]
   },
   {
    "storeId": "rakuen",
    "storeName": "楽園南越谷",
    "area": "南越谷・車20分",
-   "score": 48.5,
-   "scoreLabel": "様子見",
-   "rank": "対抗",
+   "score": 73.5,
+   "scoreLabel": "期待度 高い",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "月日ゾロ目（ベイズ勝率 0.50・12回中7回）",
+    "公式Xで来店（抽選時刻）",
     "晒し屋1件が言及（@slotchousatai）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "yasuda-misato",
+   "storeName": "やすだ三郷",
+   "area": "三郷・車10分",
+   "score": 71.0,
+   "scoreLabel": "期待度 高い",
+   "rank": "穴",
+   "kishu": [],
+   "checks": [
+    "双乱ノ刻（ベイズ勝率 0.60・6回中5回）",
+    "公式Xで取材（抽選時刻）",
+    "晒し屋1件が言及（@amakusayasuwo）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "kicona-matsudo",
+   "storeName": "キコーナ松戸",
+   "area": "松戸・車25分",
+   "score": 65.5,
+   "scoreLabel": "期待度 高い",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "KO取材（ベイズ勝率 0.50・6回中4回）",
+    "公式Xで取材、来店（抽選時刻）"
+   ]
+  },
+  {
+   "storeId": "yasuda-yashio",
+   "storeName": "やすだ八潮",
+   "area": "八潮・車15分",
+   "score": 62.0,
+   "scoreLabel": "期待度 やや高い",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "ガブっとセブン取材（ベイズ勝率 0.40・1回中1回）",
+    "公式Xで取材、来店（抽選時刻）",
+    "晒し屋1件が言及（@amakusayasuwo）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 44.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "喰種",
+    "エヴァ"
+   ],
+   "checks": [
+    "公式Xで取材の告知あり",
+    "晒し屋3件が言及（@slotchousatai・@slotchousatai・@slotchous）",
     "第三者評価 single"
    ]
   },
@@ -50,88 +127,28 @@
    "area": "八潮・車15分",
    "score": 43.0,
    "scoreLabel": "様子見",
-   "rank": "穴",
+   "rank": "その他",
    "kishu": [],
    "checks": [
     "周年12/27（ベイズ勝率 0.40・1回中1回）"
    ]
   },
   {
-   "storeId": "para-mabashi",
-   "storeName": "パラッツォ馬橋駅前",
-   "area": "馬橋・車25分",
-   "score": 41.6,
-   "scoreLabel": "様子見",
-   "rank": "穴",
-   "kishu": [],
-   "checks": [
-    "2のつく日（ベイズ勝率 0.52・17回中10回）"
-   ]
-  },
-  {
-   "storeId": "kicona-matsudo",
-   "storeName": "キコーナ松戸",
-   "area": "松戸・車25分",
-   "score": 40.5,
-   "scoreLabel": "様子見",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "KO取材（ベイズ勝率 0.50・6回中4回）"
-   ]
-  },
-  {
-   "storeId": "yasuda-misato",
-   "storeName": "やすだ三郷",
-   "area": "三郷・車10分",
-   "score": 38.0,
-   "scoreLabel": "様子見",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "双乱ノ刻（ベイズ勝率 0.60・6回中5回）"
-   ]
-  },
-  {
-   "storeId": "yasuda-yashio",
-   "storeName": "やすだ八潮",
-   "area": "八潮・車15分",
-   "score": 29.0,
+   "storeId": "peark-soka",
+   "storeName": "ピーアーク草加",
+   "area": "草加・車20分",
+   "score": 26.0,
    "scoreLabel": "見送り",
    "rank": "その他",
    "kishu": [],
    "checks": [
-    "ガブっとセブン取材（ベイズ勝率 0.40・1回中1回）"
-   ]
-  },
-  {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 19.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "晒し屋1件が言及（@slotchousatai）",
+    "晒し屋2件が言及（@slotchousatai・@slotchousatai）",
     "第三者評価 single"
    ]
   },
   {
    "storeId": "sap-soka",
    "storeName": "SAP草加",
-   "area": "草加・車20分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "peark-soka",
-   "storeName": "ピーアーク草加",
    "area": "草加・車20分",
    "score": 18.0,
    "scoreLabel": "見送り",
