@@ -1,7 +1,7 @@
 {
  "targetDate": "2026-12-14",
  "targetDateLabel": "12/14(月)",
- "updatedAt": "12/13 12:40 更新",
+ "updatedAt": "12/14 12:00 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -22,12 +22,50 @@
    "storeId": "garden-yashio",
    "storeName": "新!ガーデン八潮",
    "area": "八潮・車15分",
-   "score": 43.0,
-   "scoreLabel": "様子見",
+   "score": 63.0,
+   "scoreLabel": "期待度 やや高い",
    "rank": "本命",
    "kishu": [],
    "checks": [
-    "周年12/27（ベイズ勝率 0.40・1回中1回）"
+    "周年12/27（ベイズ勝率 0.40・1回中1回）",
+    "公式Xで来店の告知あり"
+   ]
+  },
+  {
+   "storeId": "para-misato",
+   "storeName": "パラッツォ三郷中央",
+   "area": "三郷・車10分",
+   "score": 58.0,
+   "scoreLabel": "期待度 やや高い",
+   "rank": "対抗",
+   "kishu": [
+    "S級WEEK",
+    "乙女",
+    "戦国",
+    "e牙狼12"
+   ],
+   "checks": [
+    "公式Xで取材、調査の告知あり",
+    "晒し屋1件が言及（@slo1_tyousataiZ）",
+    "第三者評価 single"
+   ]
+  },
+  {
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 55.3,
+   "scoreLabel": "期待度 やや高い",
+   "rank": "穴",
+   "kishu": [
+    "SAO",
+    "リコリス",
+    "リオ",
+    "エヴァ"
+   ],
+   "checks": [
+    "剛腕のリアル（ベイズ勝率 0.43・10回中5回）",
+    "公式Xで来店の告知あり"
    ]
   },
   {
@@ -36,34 +74,29 @@
    "area": "松戸・車25分",
    "score": 40.5,
    "scoreLabel": "様子見",
-   "rank": "対抗",
-   "kishu": [],
+   "rank": "穴",
+   "kishu": [
+    "ジャグラー"
+   ],
    "checks": [
     "KO取材（ベイズ勝率 0.50・6回中4回）"
    ]
   },
   {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 30.3,
-   "scoreLabel": "見送り",
-   "rank": "穴",
-   "kishu": [],
-   "checks": [
-    "剛腕のリアル（ベイズ勝率 0.43・10回中5回）"
-   ]
-  },
-  {
-   "storeId": "para-misato",
-   "storeName": "パラッツォ三郷中央",
+   "storeId": "yasuda-misato",
+   "storeName": "やすだ三郷",
    "area": "三郷・車10分",
-   "score": 25.0,
-   "scoreLabel": "見送り",
-   "rank": "穴",
-   "kishu": [],
+   "score": 38.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "S級WEEK",
+    "ゴッド"
+   ],
    "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
+    "晒し屋@slo1_tyousataiZ（信頼度B）で取材、来店、調査の告知あり",
+    "晒し屋2件が言及（@slo1_tyousataiZ・@PAA_pmportal）",
+    "第三者評価 medium"
    ]
   },
   {
@@ -118,18 +151,6 @@
    "storeId": "yasuda-yashio",
    "storeName": "やすだ八潮",
    "area": "八潮・車15分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
-   "storeId": "yasuda-misato",
-   "storeName": "やすだ三郷",
-   "area": "三郷・車10分",
    "score": 11.0,
    "scoreLabel": "見送り",
    "rank": "その他",
