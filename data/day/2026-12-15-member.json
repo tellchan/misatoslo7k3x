@@ -1,7 +1,7 @@
 {
  "targetDate": "2026-12-15",
  "targetDateLabel": "12/15(火)",
- "updatedAt": "12/14 12:00 更新",
+ "updatedAt": "12/15 18:16 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -22,57 +22,29 @@
    "storeId": "garden-yashio",
    "storeName": "新!ガーデン八潮",
    "area": "八潮・車15分",
-   "score": 43.0,
-   "scoreLabel": "様子見",
+   "score": 63.0,
+   "scoreLabel": "期待度 やや高い",
    "rank": "本命",
    "kishu": [],
    "checks": [
-    "周年12/27（ベイズ勝率 0.40・1回中1回）"
+    "周年12/27（ベイズ勝率 0.40・1回中1回）",
+    "公式Xで取材、来店の告知あり"
    ],
    "basis": [
     {
      "title": "法則: 周年12/27",
      "body": "開催パターン「12月末」。日付で該当。1回適用して1回成功、ベイズ勝率 0.400（Tier3）。"
-    }
-   ],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 43.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 2
-   },
-   "breakdown": {
-    "rank": 25,
-    "rule": 18.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "para-mabashi",
-   "storeName": "パラッツォ馬橋駅前",
-   "area": "馬橋・車25分",
-   "score": 38.0,
-   "scoreLabel": "様子見",
-   "rank": "対抗",
-   "kishu": [],
-   "checks": [
-    "公式Xで周年の告知あり"
-   ],
-   "basis": [
+    },
     {
      "kind": "tweets",
      "title": "X告知・示唆まとめ（1件）",
-     "body": "公式X 1件 が 周年。",
+     "body": "公式X 1件 が 取材・来店。",
      "kishu": [],
      "posts": [
       {
-       "who": "公式@palazzo_mabashi 12/13 20:00",
-       "text": "周年を告知「街はクリスマスムード一色ですね!」",
-       "url": "https://x.com/palazzo_mabashi/status/2132068016917545380"
+       "who": "公式@g_yashio 12/14 18:41",
+       "text": "取材・来店を告知「明日12月15日(月)」",
+       "url": "https://x.com/g_yashio/status/2132410603251827100"
       }
      ]
     }
@@ -81,19 +53,19 @@
    "narabi": "",
    "sources": [
     {
-     "label": "@palazzo_mabashi 12/13 20:00",
-     "url": "https://x.com/palazzo_mabashi/status/2132068016917545380"
+     "label": "@g_yashio 12/14 18:41",
+     "url": "https://x.com/g_yashio/status/2132410603251827100"
     }
    ],
    "scores": {
-    "v1": 38.0,
+    "v1": 63.0,
     "v1_third_avg": null,
     "v2": null,
-    "star_v1": 2
+    "star_v1": 3
    },
    "breakdown": {
-    "rank": 18,
-    "rule": 0.0,
+    "rank": 25,
+    "rule": 18.0,
     "kokuchi": 20,
     "third": 0
    }
@@ -102,60 +74,480 @@
    "storeId": "maruhan-kameari",
    "storeName": "マルハン亀有",
    "area": "亀有・車30分",
-   "score": 32.0,
-   "scoreLabel": "見送り",
-   "rank": "穴",
-   "kishu": [],
+   "score": 57.0,
+   "scoreLabel": "期待度 やや高い",
+   "rank": "対抗",
+   "kishu": [
+    "リコリコ",
+    "ゴッド",
+    "ジャグラー",
+    "喰種"
+   ],
    "checks": [
-    "日替わりテーマ（ベイズ勝率 0.47・11回中6回）"
+    "日替わりテーマ（ベイズ勝率 0.47・11回中6回）",
+    "晒し屋@slo1_tyousataiZ（信頼度B）で強化（台数）",
+    "晒し屋1件が言及（@slo1_tyousataiZ）",
+    "第三者評価 single"
    ],
    "basis": [
     {
      "title": "法則: 日替わりテーマ",
      "body": "開催パターン「3の日/5の日/7の日」。日付で該当。11回適用して6回成功、ベイズ勝率 0.467（Tier2）。"
+    },
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（2件）",
+     "body": "公式X 1件／晒し屋 1件 が 強化、台数・抽選方法。",
+     "kishu": [
+      "リコリコ",
+      "ゴッド",
+      "ジャグラー",
+      "喰種",
+      "番長",
+      "からくり"
+     ],
+     "posts": [
+      {
+       "who": "晒し屋@slo1_tyousataiZ(B) 12/14 22:20",
+       "text": "強化の情報「12/15」。台数",
+       "url": "https://x.com/slo1_tyousataiZ/status/2132465769149808664"
+      },
+      {
+       "who": "公式@maruhan_kameari 12/14 19:10",
+       "text": "「明日のご案内」。抽選方法",
+       "url": "https://x.com/maruhan_kameari/status/2132417815730585868"
+      }
+     ]
     }
    ],
    "chusen": "",
    "narabi": "",
-   "sources": [],
+   "sources": [
+    {
+     "label": "@slo1_tyousataiZ 12/14 22:20",
+     "url": "https://x.com/slo1_tyousataiZ/status/2132465769149808664"
+    },
+    {
+     "label": "@maruhan_kameari 12/14 19:10",
+     "url": "https://x.com/maruhan_kameari/status/2132417815730585868"
+    }
+   ],
    "scores": {
-    "v1": 32.0,
-    "v1_third_avg": null,
+    "v1": 57.0,
+    "v1_third_avg": 55.1,
     "v2": null,
-    "star_v1": 1
+    "star_v1": 3
    },
    "breakdown": {
     "rank": 11,
     "rule": 21.0,
-    "kokuchi": 0,
-    "third": 0
+    "kokuchi": 17,
+    "third": 8
    }
   },
   {
    "storeId": "para-misato",
    "storeName": "パラッツォ三郷中央",
    "area": "三郷・車10分",
-   "score": 25.0,
-   "scoreLabel": "見送り",
+   "score": 50.0,
+   "scoreLabel": "期待度 やや高い",
    "rank": "穴",
    "kishu": [],
    "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
+    "公式Xで取材、周年（抽選時刻）"
    ],
-   "basis": [],
-   "chusen": "",
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（2件）",
+     "body": "公式X 2件 が 取材・周年、抽選時刻。",
+     "kishu": [],
+     "posts": [
+      {
+       "who": "公式@palazzo_misato 12/14 18:22",
+       "text": "取材・周年を告知「\\\\創業55周年」。抽選時刻",
+       "url": "https://x.com/palazzo_misato/status/2132405735942480035"
+      },
+      {
+       "who": "公式@palazzo_misato 12/15 07:55",
+       "text": "周年を告知「本日でパラッツォは」。抽選時刻",
+       "url": "https://x.com/palazzo_misato/status/2132610333730820467"
+      }
+     ]
+    }
+   ],
+   "chusen": "入場抽選 9:40",
    "narabi": "",
-   "sources": [],
+   "sources": [
+    {
+     "label": "@palazzo_misato 12/14 18:22",
+     "url": "https://x.com/palazzo_misato/status/2132405735942480035"
+    },
+    {
+     "label": "@palazzo_misato 12/15 07:55",
+     "url": "https://x.com/palazzo_misato/status/2132610333730820467"
+    }
+   ],
    "scores": {
-    "v1": 25.0,
+    "v1": 50.0,
     "v1_third_avg": null,
     "v2": null,
-    "star_v1": 1
+    "star_v1": 3
    },
    "breakdown": {
     "rank": 25,
     "rule": 0.0,
-    "kokuchi": 0,
+    "kokuchi": 25,
+    "third": 0
+   }
+  },
+  {
+   "storeId": "peark-soka",
+   "storeName": "ピーアーク草加",
+   "area": "草加・車20分",
+   "score": 45.0,
+   "scoreLabel": "様子見",
+   "rank": "穴",
+   "kishu": [
+    "ゴッド",
+    "ジャグラー"
+   ],
+   "checks": [
+    "晒し屋@PAA_pmportal（信頼度A）で取材、来店、収録の告知あり",
+    "晒し屋2件が言及（@PAA_pmportal・@slotchousatai）",
+    "第三者評価 medium"
+   ],
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（2件）",
+     "body": "晒し屋 2件 が 取材・来店・収録・スロパチ。",
+     "kishu": [
+      "ゴッド",
+      "ジャグラー"
+     ],
+     "posts": [
+      {
+       "who": "晒し屋@PAA_pmportal(A) 12/14 21:54",
+       "text": "取材・来店・収録の情報「明日 2026/12/15(火)」",
+       "url": "https://x.com/PAA_pmportal/status/2132459265902494192"
+      },
+      {
+       "who": "晒し屋@slotchousatai(A) 12/15 06:00",
+       "text": "取材・来店・スロパチの情報「12/15 本日まとめ1~4(4)」",
+       "url": "https://x.com/slotchousatai/status/2132581403590320602"
+      }
+     ]
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [
+    {
+     "label": "@PAA_pmportal 12/14 21:54",
+     "url": "https://x.com/PAA_pmportal/status/2132459265902494192"
+    },
+    {
+     "label": "@slotchousatai 12/15 06:00",
+     "url": "https://x.com/slotchousatai/status/2132581403590320602"
+    }
+   ],
+   "scores": {
+    "v1": 45.0,
+    "v1_third_avg": 55.9,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 18,
+    "rule": 0.0,
+    "kokuchi": 17,
+    "third": 10
+   }
+  },
+  {
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 44.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "ジャグラー",
+    "リオ",
+    "マイジャグ"
+   ],
+   "checks": [
+    "公式Xで来店の告知あり",
+    "晒し屋2件が言及（@chiba_pachislo・@chiba_pachislo）",
+    "第三者評価 single"
+   ],
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（3件）",
+     "body": "公式X 1件／晒し屋 2件 が 取材・来店・収録・調査。",
+     "kishu": [
+      "ジャグラー",
+      "リオ",
+      "マイジャグ"
+     ],
+     "posts": [
+      {
+       "who": "晒し屋@chiba_pachislo(A) 12/14 17:00",
+       "text": "取材・来店・収録の情報「明日12/15(火) 千葉注目ホールまとめ」",
+       "url": "https://x.com/chiba_pachislo/status/2132385100960850191"
+      },
+      {
+       "who": "晒し屋@chiba_pachislo(A) 12/15 17:00",
+       "text": "取材・来店・調査の情報「明日12/16(水) 千葉注目ホールまとめ」",
+       "url": "https://x.com/chiba_pachislo/status/2132747497084743700"
+      },
+      {
+       "who": "公式@XAmatsudo 12/14 21:00",
+       "text": "来店を告知「明日12月15日(火)のエクス松戸は」",
+       "url": "https://x.com/XAmatsudo/status/2132445517665743263"
+      }
+     ]
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [
+    {
+     "label": "@chiba_pachislo 12/14 17:00",
+     "url": "https://x.com/chiba_pachislo/status/2132385100960850191"
+    },
+    {
+     "label": "@chiba_pachislo 12/15 17:00",
+     "url": "https://x.com/chiba_pachislo/status/2132747497084743700"
+    },
+    {
+     "label": "@XAmatsudo 12/14 21:00",
+     "url": "https://x.com/XAmatsudo/status/2132445517665743263"
+    }
+   ],
+   "scores": {
+    "v1": 44.0,
+    "v1_third_avg": 48.6,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 11,
+    "rule": 0.0,
+    "kokuchi": 25,
+    "third": 8
+   }
+  },
+  {
+   "storeId": "yasuda-yashio",
+   "storeName": "やすだ八潮",
+   "area": "八潮・車15分",
+   "score": 44.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [
+    "ジャグラー",
+    "北斗",
+    "ミリオンゴッド",
+    "ゴッド"
+   ],
+   "checks": [
+    "公式Xで取材（台数）",
+    "晒し屋1件が言及（@pachi_seven）",
+    "第三者評価 single"
+   ],
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（3件）",
+     "body": "公式X 2件／晒し屋 1件 が 取材、台数。",
+     "kishu": [
+      "ジャグラー",
+      "北斗",
+      "ミリオンゴッド",
+      "ゴッド",
+      "喰種",
+      "リオ"
+     ],
+     "posts": [
+      {
+       "who": "晒し屋@pachi_seven(B) 12/14 18:12",
+       "text": "取材の情報「12/15(火)はやすだ2店舗で」",
+       "url": "https://x.com/pachi_seven/status/2132403233431994519"
+      },
+      {
+       "who": "公式@yasuda_yashio 12/14 18:55",
+       "text": "取材を告知「明日も!!徹底!!」。台数",
+       "url": "https://x.com/yasuda_yashio/status/2132414040454603206"
+      },
+      {
+       "who": "公式@yasuda_yashio 12/15 08:55",
+       "text": "取材を告知「本日12月15日の」",
+       "url": "https://x.com/yasuda_yashio/status/2132625433640198215"
+      }
+     ]
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [
+    {
+     "label": "@pachi_seven 12/14 18:12",
+     "url": "https://x.com/pachi_seven/status/2132403233431994519"
+    },
+    {
+     "label": "@yasuda_yashio 12/14 18:55",
+     "url": "https://x.com/yasuda_yashio/status/2132414040454603206"
+    },
+    {
+     "label": "@yasuda_yashio 12/15 08:55",
+     "url": "https://x.com/yasuda_yashio/status/2132625433640198215"
+    }
+   ],
+   "scores": {
+    "v1": 44.0,
+    "v1_third_avg": 48.6,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 11,
+    "rule": 0.0,
+    "kokuchi": 25,
+    "third": 8
+   }
+  },
+  {
+   "storeId": "yasuda-misato",
+   "storeName": "やすだ三郷",
+   "area": "三郷・車10分",
+   "score": 44.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "公式Xで取材（抽選時刻）",
+    "晒し屋1件が言及（@amakusayasuwo）",
+    "第三者評価 single"
+   ],
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（2件）",
+     "body": "公式X 1件／晒し屋 1件 が 応援団・調査・取材、抽選時刻。",
+     "kishu": [],
+     "posts": [
+      {
+       "who": "晒し屋@amakusayasuwo(B) 12/15 17:23",
+       "text": "応援団・調査の情報「【12/15更新】【PR】」",
+       "url": "https://x.com/amakusayasuwo/status/2132753406993576322"
+      },
+      {
+       "who": "公式@yasuda_misato 12/14 19:55",
+       "text": "取材を告知「やすだ三郷店です」。抽選時刻",
+       "url": "https://x.com/yasuda_misato/status/2132429140892488127"
+      }
+     ]
+    }
+   ],
+   "chusen": "入場抽選 9:40",
+   "narabi": "",
+   "sources": [
+    {
+     "label": "@amakusayasuwo 12/15 17:23",
+     "url": "https://x.com/amakusayasuwo/status/2132753406993576322"
+    },
+    {
+     "label": "@yasuda_misato 12/14 19:55",
+     "url": "https://x.com/yasuda_misato/status/2132429140892488127"
+    }
+   ],
+   "scores": {
+    "v1": 44.0,
+    "v1_third_avg": 48.6,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 11,
+    "rule": 0.0,
+    "kokuchi": 25,
+    "third": 8
+   }
+  },
+  {
+   "storeId": "para-mabashi",
+   "storeName": "パラッツォ馬橋駅前",
+   "area": "馬橋・車25分",
+   "score": 43.0,
+   "scoreLabel": "様子見",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "公式Xで取材、来店、収録（抽選時刻）"
+   ],
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（4件）",
+     "body": "公式X 4件 が 周年・取材・来店・収録、抽選時刻。",
+     "kishu": [],
+     "posts": [
+      {
+       "who": "公式@palazzo_mabashi 12/13 20:00",
+       "text": "周年を告知「街はクリスマスムード一色ですね!」",
+       "url": "https://x.com/palazzo_mabashi/status/2132068016917545380"
+      },
+      {
+       "who": "公式@palazzo_mabashi 12/14 18:00",
+       "text": "周年を告知「SINCE 1971.12.15」",
+       "url": "https://x.com/palazzo_mabashi/status/2132400201243512912"
+      },
+      {
+       "who": "公式@palazzo_mabashi 12/14 20:00",
+       "text": "取材・来店・収録を告知「明日12月15日」。抽選時刻",
+       "url": "https://x.com/palazzo_mabashi/status/2132430424492196119"
+      },
+      {
+       "who": "公式@palazzo_mabashi 12/15 08:00",
+       "text": "周年を告知「本日12月15日」。抽選時刻",
+       "url": "https://x.com/palazzo_mabashi/status/2132611606743810461"
+      }
+     ]
+    }
+   ],
+   "chusen": "入場抽選 9:45\n",
+   "narabi": "",
+   "sources": [
+    {
+     "label": "@palazzo_mabashi 12/13 20:00",
+     "url": "https://x.com/palazzo_mabashi/status/2132068016917545380"
+    },
+    {
+     "label": "@palazzo_mabashi 12/14 18:00",
+     "url": "https://x.com/palazzo_mabashi/status/2132400201243512912"
+    },
+    {
+     "label": "@palazzo_mabashi 12/14 20:00",
+     "url": "https://x.com/palazzo_mabashi/status/2132430424492196119"
+    },
+    {
+     "label": "@palazzo_mabashi 12/15 08:00",
+     "url": "https://x.com/palazzo_mabashi/status/2132611606743810461"
+    }
+   ],
+   "scores": {
+    "v1": 43.0,
+    "v1_third_avg": null,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 18,
+    "rule": 0.0,
+    "kokuchi": 25,
     "third": 0
    }
   },
@@ -166,42 +558,37 @@
    "score": 18.0,
    "scoreLabel": "見送り",
    "rank": "その他",
-   "kishu": [],
+   "kishu": [
+    "喰種"
+   ],
    "checks": [
     "該当法則なし・告知なし。店格のみでの評価"
    ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 18.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 18,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "peark-soka",
-   "storeName": "ピーアーク草加",
-   "area": "草加・車20分",
-   "score": 18.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（1件）",
+     "body": "公式X 1件 が言及。",
+     "kishu": [
+      "喰種"
+     ],
+     "posts": [
+      {
+       "who": "公式@SAPsouka 12/14 20:06",
+       "text": "「SAPグループ」",
+       "url": "https://x.com/SAPsouka/status/2132432014167138459"
+      }
+     ]
+    }
    ],
-   "basis": [],
    "chusen": "",
    "narabi": "",
-   "sources": [],
+   "sources": [
+    {
+     "label": "@SAPsouka 12/14 20:06",
+     "url": "https://x.com/SAPsouka/status/2132432014167138459"
+    }
+   ],
    "scores": {
     "v1": 18.0,
     "v1_third_avg": null,
@@ -254,10 +641,29 @@
    "checks": [
     "該当法則なし・告知なし。店格のみでの評価"
    ],
-   "basis": [],
+   "basis": [
+    {
+     "kind": "tweets",
+     "title": "X告知・示唆まとめ（1件）",
+     "body": "公式X 1件 が言及。",
+     "kishu": [],
+     "posts": [
+      {
+       "who": "公式@mkg_rakuen 12/15 10:00",
+       "text": "「楽園南越谷店です」",
+       "url": "https://x.com/mkg_rakuen/status/2132641796228354074"
+      }
+     ]
+    }
+   ],
    "chusen": "",
    "narabi": "",
-   "sources": [],
+   "sources": [
+    {
+     "label": "@mkg_rakuen 12/15 10:00",
+     "url": "https://x.com/mkg_rakuen/status/2132641796228354074"
+    }
+   ],
    "scores": {
     "v1": 18.0,
     "v1_third_avg": null,
@@ -266,90 +672,6 @@
    },
    "breakdown": {
     "rank": 18,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 11.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 11,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "yasuda-yashio",
-   "storeName": "やすだ八潮",
-   "area": "八潮・車15分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 11.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 11,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "yasuda-misato",
-   "storeName": "やすだ三郷",
-   "area": "三郷・車10分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 11.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 11,
     "rule": 0.0,
     "kokuchi": 0,
     "third": 0
