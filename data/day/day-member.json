@@ -1,7 +1,7 @@
 {
- "targetDate": "2026-12-16",
- "targetDateLabel": "12/16(水)",
- "updatedAt": "12/15 18:16 更新",
+ "targetDate": "2026-12-17",
+ "targetDateLabel": "12/17(木)",
+ "updatedAt": "12/16 14:27 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -52,56 +52,36 @@
    }
   },
   {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 28.0,
-   "scoreLabel": "見送り",
+   "storeId": "maruhan-kameari",
+   "storeName": "マルハン亀有",
+   "area": "亀有・車30分",
+   "score": 38.0,
+   "scoreLabel": "様子見",
    "rank": "対抗",
    "kishu": [],
    "checks": [
-    "6の日/新生夏開幕（未実測・事前確率 0.20）",
-    "晒し屋1件が言及（@chiba_pachislo）",
-    "第三者評価 single"
+    "7のつく日（ベイズ勝率 0.60・6回中5回）"
    ],
    "basis": [
     {
-     "title": "法則: 6の日/新生夏開幕",
-     "body": "開催パターン「6日・16日・26日」。日付で該当。実績未測定のため事前確率 0.20 を使用（Tier3）。主根拠にはしない。"
-    },
-    {
-     "kind": "tweets",
-     "title": "X告知・示唆まとめ（1件）",
-     "body": "晒し屋 1件 が 取材・来店・調査・周年。",
-     "kishu": [],
-     "posts": [
-      {
-       "who": "晒し屋@chiba_pachislo(A) 12/15 17:00",
-       "text": "取材・来店・調査の情報「明日12/16(水) 千葉注目ホールまとめ」",
-       "url": "https://x.com/chiba_pachislo/status/2132747497084743700"
-      }
-     ]
+     "title": "法則: 7のつく日",
+     "body": "開催パターン「7日・17日・27日」。日付で該当。6回適用して5回成功、ベイズ勝率 0.600（Tier2）。"
     }
    ],
    "chusen": "",
    "narabi": "",
-   "sources": [
-    {
-     "label": "@chiba_pachislo 12/15 17:00",
-     "url": "https://x.com/chiba_pachislo/status/2132747497084743700"
-    }
-   ],
+   "sources": [],
    "scores": {
-    "v1": 28.0,
-    "v1_third_avg": 40.6,
+    "v1": 38.0,
+    "v1_third_avg": null,
     "v2": null,
-    "star_v1": 1
+    "star_v1": 2
    },
    "breakdown": {
     "rank": 11,
-    "rule": 9.0,
+    "rule": 27.0,
     "kokuchi": 0,
-    "third": 8
+    "third": 0
    }
   },
   {
@@ -133,45 +113,12 @@
    }
   },
   {
-   "storeId": "maruhan-kameari",
-   "storeName": "マルハン亀有",
-   "area": "亀有・車30分",
-   "score": 20.0,
-   "scoreLabel": "見送り",
-   "rank": "穴",
-   "kishu": [],
-   "checks": [
-    "⑥のつく日 フリースタイル（未実測・事前確率 0.20）"
-   ],
-   "basis": [
-    {
-     "title": "法則: ⑥のつく日 フリースタイル",
-     "body": "開催パターン「6日・16日・26日」。日付で該当。実績未測定のため事前確率 0.20 を使用（Tier3）。主根拠にはしない。"
-    }
-   ],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 20.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 11,
-    "rule": 9.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
    "storeId": "yasuda-misato",
    "storeName": "やすだ三郷",
    "area": "三郷・車10分",
    "score": 19.0,
    "scoreLabel": "見送り",
-   "rank": "その他",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "晒し屋1件が言及（@amakusayasuwo）",
@@ -348,6 +295,34 @@
    },
    "breakdown": {
     "rank": 18,
+    "rule": 0.0,
+    "kokuchi": 0,
+    "third": 0
+   }
+  },
+  {
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 11.0,
+   "scoreLabel": "見送り",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "該当法則なし・告知なし。店格のみでの評価"
+   ],
+   "basis": [],
+   "chusen": "",
+   "narabi": "",
+   "sources": [],
+   "scores": {
+    "v1": 11.0,
+    "v1_third_avg": null,
+    "v2": null,
+    "star_v1": 1
+   },
+   "breakdown": {
+    "rank": 11,
     "rule": 0.0,
     "kokuchi": 0,
     "third": 0

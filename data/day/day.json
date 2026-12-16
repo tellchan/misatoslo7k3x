@@ -1,7 +1,7 @@
 {
- "targetDate": "2026-12-16",
- "targetDateLabel": "12/16(水)",
- "updatedAt": "12/15 18:16 更新",
+ "targetDate": "2026-12-17",
+ "targetDateLabel": "12/17(木)",
+ "updatedAt": "12/16 14:27 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -31,17 +31,15 @@
    ]
   },
   {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 28.0,
-   "scoreLabel": "見送り",
+   "storeId": "maruhan-kameari",
+   "storeName": "マルハン亀有",
+   "area": "亀有・車30分",
+   "score": 38.0,
+   "scoreLabel": "様子見",
    "rank": "対抗",
    "kishu": [],
    "checks": [
-    "6の日/新生夏開幕（未実測・事前確率 0.20）",
-    "晒し屋1件が言及（@chiba_pachislo）",
-    "第三者評価 single"
+    "7のつく日（ベイズ勝率 0.60・6回中5回）"
    ]
   },
   {
@@ -57,24 +55,12 @@
    ]
   },
   {
-   "storeId": "maruhan-kameari",
-   "storeName": "マルハン亀有",
-   "area": "亀有・車30分",
-   "score": 20.0,
-   "scoreLabel": "見送り",
-   "rank": "穴",
-   "kishu": [],
-   "checks": [
-    "⑥のつく日 フリースタイル（未実測・事前確率 0.20）"
-   ]
-  },
-  {
    "storeId": "yasuda-misato",
    "storeName": "やすだ三郷",
    "area": "三郷・車10分",
    "score": 19.0,
    "scoreLabel": "見送り",
-   "rank": "その他",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "晒し屋1件が言及（@amakusayasuwo）",
@@ -134,6 +120,18 @@
    "storeName": "楽園南越谷",
    "area": "南越谷・車20分",
    "score": 18.0,
+   "scoreLabel": "見送り",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "該当法則なし・告知なし。店格のみでの評価"
+   ]
+  },
+  {
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 11.0,
    "scoreLabel": "見送り",
    "rank": "その他",
    "kishu": [],
