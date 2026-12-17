@@ -1,7 +1,7 @@
 {
- "targetDate": "2026-12-18",
- "targetDateLabel": "12/18(金)",
- "updatedAt": "12/17 05:39 更新",
+ "targetDate": "2026-12-19",
+ "targetDateLabel": "12/19(土)",
+ "updatedAt": "12/18 02:29 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -19,39 +19,39 @@
  "locked": false,
  "predictions": [
   {
-   "storeId": "para-misato",
-   "storeName": "パラッツォ三郷中央",
-   "area": "三郷・車10分",
-   "score": 52.0,
-   "scoreLabel": "期待度 やや高い",
-   "rank": "本命",
-   "kishu": [],
-   "checks": [
-    "月周年日（ベイズ勝率 0.60・6回中5回）"
-   ]
-  },
-  {
    "storeId": "garden-yashio",
    "storeName": "新!ガーデン八潮",
    "area": "八潮・車15分",
-   "score": 51.6,
-   "scoreLabel": "期待度 やや高い",
-   "rank": "対抗",
+   "score": 43.0,
+   "scoreLabel": "様子見",
+   "rank": "本命",
    "kishu": [],
    "checks": [
-    "スロパチ来店in埼玉（ベイズ勝率 0.59・18回中12回）"
+    "周年12/27（ベイズ勝率 0.40・1回中1回）"
    ]
   },
   {
-   "storeId": "para-mabashi",
-   "storeName": "パラッツォ馬橋駅前",
-   "area": "馬橋・車25分",
-   "score": 36.9,
+   "storeId": "kicona-matsudo",
+   "storeName": "キコーナ松戸",
+   "area": "松戸・車25分",
+   "score": 40.5,
    "scoreLabel": "様子見",
+   "rank": "対抗",
+   "kishu": [],
+   "checks": [
+    "東京喰種インパクト（ベイズ勝率 0.50・6回中4回）"
+   ]
+  },
+  {
+   "storeId": "para-misato",
+   "storeName": "パラッツォ三郷中央",
+   "area": "三郷・車10分",
+   "score": 25.0,
+   "scoreLabel": "見送り",
    "rank": "穴",
    "kishu": [],
    "checks": [
-    "8のつく日（ベイズ勝率 0.42・15回中7回）"
+    "該当法則なし・告知なし。店格のみでの評価"
    ]
   },
   {
@@ -91,9 +91,9 @@
    ]
   },
   {
-   "storeId": "kicona-matsudo",
-   "storeName": "キコーナ松戸",
-   "area": "松戸・車25分",
+   "storeId": "para-mabashi",
+   "storeName": "パラッツォ馬橋駅前",
+   "area": "馬橋・車25分",
    "score": 18.0,
    "scoreLabel": "見送り",
    "rank": "その他",
