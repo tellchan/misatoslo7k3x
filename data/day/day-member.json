@@ -1,7 +1,7 @@
 {
- "targetDate": "2026-12-19",
- "targetDateLabel": "12/19(土)",
- "updatedAt": "12/18 02:29 更新",
+ "targetDate": "2026-12-20",
+ "targetDateLabel": "12/20(日)",
+ "updatedAt": "12/19 02:12 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -19,12 +19,45 @@
  "locked": false,
  "predictions": [
   {
+   "storeId": "para-misato",
+   "storeName": "パラッツォ三郷中央",
+   "area": "三郷・車10分",
+   "score": 46.3,
+   "scoreLabel": "様子見",
+   "rank": "本命",
+   "kishu": [],
+   "checks": [
+    "特定日/BIGBOSS（ベイズ勝率 0.47・15回中8回）"
+   ],
+   "basis": [
+    {
+     "title": "法則: 特定日/BIGBOSS",
+     "body": "開催パターン「2のつく日」。日付で該当。15回適用して8回成功、ベイズ勝率 0.474（Tier2）。"
+    }
+   ],
+   "chusen": "",
+   "narabi": "",
+   "sources": [],
+   "scores": {
+    "v1": 46.3,
+    "v1_third_avg": null,
+    "v2": null,
+    "star_v1": 2
+   },
+   "breakdown": {
+    "rank": 25,
+    "rule": 21.3,
+    "kokuchi": 0,
+    "third": 0
+   }
+  },
+  {
    "storeId": "garden-yashio",
    "storeName": "新!ガーデン八潮",
    "area": "八潮・車15分",
    "score": 43.0,
    "scoreLabel": "様子見",
-   "rank": "本命",
+   "rank": "対抗",
    "kishu": [],
    "checks": [
     "周年12/27（ベイズ勝率 0.40・1回中1回）"
@@ -57,7 +90,7 @@
    "area": "松戸・車25分",
    "score": 40.5,
    "scoreLabel": "様子見",
-   "rank": "対抗",
+   "rank": "穴",
    "kishu": [],
    "checks": [
     "東京喰種インパクト（ベイズ勝率 0.50・6回中4回）"
@@ -85,29 +118,34 @@
    }
   },
   {
-   "storeId": "para-misato",
-   "storeName": "パラッツォ三郷中央",
-   "area": "三郷・車10分",
-   "score": 25.0,
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 33.5,
    "scoreLabel": "見送り",
    "rank": "穴",
    "kishu": [],
    "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
+    "0のつく日（ベイズ勝率 0.50・10回中6回）"
    ],
-   "basis": [],
+   "basis": [
+    {
+     "title": "法則: 0のつく日",
+     "body": "開催パターン「10日・20日・30日」。日付で該当。10回適用して6回成功、ベイズ勝率 0.500（Tier2）。"
+    }
+   ],
    "chusen": "",
    "narabi": "",
    "sources": [],
    "scores": {
-    "v1": 25.0,
+    "v1": 33.5,
     "v1_third_avg": null,
     "v2": null,
     "star_v1": 1
    },
    "breakdown": {
-    "rank": 25,
-    "rule": 0.0,
+    "rank": 11,
+    "rule": 22.5,
     "kokuchi": 0,
     "third": 0
    }
@@ -118,7 +156,7 @@
    "area": "八潮・車15分",
    "score": 24.8,
    "scoreLabel": "見送り",
-   "rank": "穴",
+   "rank": "その他",
    "kishu": [],
    "checks": [
     "帝界の王（ベイズ勝率 0.31・9回中3回）"
@@ -252,34 +290,6 @@
    },
    "breakdown": {
     "rank": 18,
-    "rule": 0.0,
-    "kokuchi": 0,
-    "third": 0
-   }
-  },
-  {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ],
-   "basis": [],
-   "chusen": "",
-   "narabi": "",
-   "sources": [],
-   "scores": {
-    "v1": 11.0,
-    "v1_third_avg": null,
-    "v2": null,
-    "star_v1": 1
-   },
-   "breakdown": {
-    "rank": 11,
     "rule": 0.0,
     "kokuchi": 0,
     "third": 0
