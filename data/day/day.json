@@ -1,7 +1,7 @@
 {
- "targetDate": "2026-12-23",
- "targetDateLabel": "12/23(水)",
- "updatedAt": "12/22 05:40 更新",
+ "targetDate": "2026-12-24",
+ "targetDateLabel": "12/24(木)",
+ "updatedAt": "12/23 03:36 更新",
  "model": "v1",
  "jisseki": {
   "maru": 0,
@@ -55,15 +55,15 @@
    ]
   },
   {
-   "storeId": "maruhan-kameari",
-   "storeName": "マルハン亀有",
-   "area": "亀有・車30分",
-   "score": 32.0,
+   "storeId": "exarena",
+   "storeName": "エクスアリーナ松戸",
+   "area": "松戸・車25分",
+   "score": 30.3,
    "scoreLabel": "見送り",
    "rank": "穴",
    "kishu": [],
    "checks": [
-    "日替わりテーマ（ベイズ勝率 0.47・11回中6回）"
+    "剛腕のリアル（ベイズ勝率 0.43・10回中5回）"
    ]
   },
   {
@@ -115,18 +115,6 @@
    ]
   },
   {
-   "storeId": "exarena",
-   "storeName": "エクスアリーナ松戸",
-   "area": "松戸・車25分",
-   "score": 11.0,
-   "scoreLabel": "見送り",
-   "rank": "その他",
-   "kishu": [],
-   "checks": [
-    "該当法則なし・告知なし。店格のみでの評価"
-   ]
-  },
-  {
    "storeId": "yasuda-yashio",
    "storeName": "やすだ八潮",
    "area": "八潮・車15分",
@@ -142,6 +130,18 @@
    "storeId": "yasuda-misato",
    "storeName": "やすだ三郷",
    "area": "三郷・車10分",
+   "score": 11.0,
+   "scoreLabel": "見送り",
+   "rank": "その他",
+   "kishu": [],
+   "checks": [
+    "該当法則なし・告知なし。店格のみでの評価"
+   ]
+  },
+  {
+   "storeId": "maruhan-kameari",
+   "storeName": "マルハン亀有",
+   "area": "亀有・車30分",
    "score": 11.0,
    "scoreLabel": "見送り",
    "rank": "その他",
